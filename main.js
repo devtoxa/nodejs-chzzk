@@ -1,7 +1,7 @@
 import { ChzzkClient } from 'chzzk'
 
 // 타겟 스트리머의 채널 ID (chzzk.naver.com/LIVE/채널ID)
-const CHANNEL_ID = 'channel ID'
+const CHANNEL_ID = '55765611c5fc5ef088d66bf26da61eac'
 
 async function run() {
     const client = new ChzzkClient()

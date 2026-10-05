@@ -2,6 +2,14 @@
   "name": "nodejs-chzzk",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/devToxa/nodejs-chzzk#readme",
+  "bugs": {
+    "url": "https://github.com/devToxa/nodejs-chzzk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devToxa/nodejs-chzzk.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "module",
